@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: Rotation Helper
+## Notes: Sugiere la siguiente habilidad (con icono) segun tu clase, spec y recursos. /rh para elegir el tamano. (Vanilla 1.12 / OctoWoW)
+## Author: Tu
+## Version: 3.0
+## SavedVariables: RotationHelperDB
+
+RotationHelper.lua
