@@ -1,8 +1,8 @@
 ## Interface: 11200
-## Title: Rotation Helper
-## Notes: Sugiere la siguiente habilidad (con icono) segun tu clase, spec y recursos. /rh para elegir el tamano. (Vanilla 1.12 / OctoWoW)
+## Title: |cff33ff99Rotation Helper|r
+## Notes: Rotaciones ST/AoE, menu de perfil, Sunder, action bar highlight. /rh menu. Vanilla 1.12 / OctoWoW
 ## Author: Tu
-## Version: 3.0
+## Version: 5.1
 ## SavedVariables: RotationHelperDB
 
 RotationHelper.lua
